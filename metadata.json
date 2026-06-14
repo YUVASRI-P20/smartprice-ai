@@ -1,0 +1,6 @@
+{
+  "name": "SmartPrice AI",
+  "description": "SmartPrice AI is a premium product price comparison platform that helps users compare deals, track price history, receive alerts, and get AI-powered shopping recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
